@@ -1,0 +1,7 @@
+{
+  "theme": "dark",
+  "documentTitle": "API Automation Test Report",
+  "reportName": "REST Assured BDD Execution Report",
+  "timelineEnabled": true,
+  "offlineMode": false
+}

@@ -1,0 +1,21 @@
+{
+  "validUsers": [
+    { "name": "John Mathew", "job": "QA Automation Engineer" },
+    { "name": "Priya Sharma", "job": "SDET" },
+    { "name": "Arjun Verma", "job": "Senior Software Tester" }
+  ],
+  "loginCredentials": {
+    "valid": {
+      "email": "eve.holt@reqres.in",
+      "password": "cityslicka"
+    },
+    "invalidPassword": {
+      "email": "eve.holt@reqres.in",
+      "password": ""
+    },
+    "invalidEmail": {
+      "email": "not-an-email",
+      "password": "cityslicka"
+    }
+  }
+}
